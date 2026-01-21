@@ -26,12 +26,14 @@ void loop() {
       Serial.print(" = ");
       Serial.println("Oggetto Metallico Presente");
       digitalWrite(LedMetallicoPin, HIGH);
+      digitalWrite(LedNonMetallicoPin, LOW);
     }
     else {
       Serial.print("Sensori");
       Serial.print(" = ");
       Serial.println("Oggetto Non Metallico Presente");
       digitalWrite(LedNonMetallicoPin, HIGH);
+      digitalWrite(LedMetallicoPin, LOW);
     }
   }
   else {
