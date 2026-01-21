@@ -8,6 +8,8 @@ void setup() {
   // put your setup code here, to run once:
 
   Serial.begin(9600);
+  pinMode(SensoreOtticoPin, INPUT);
+  pinMode(SensoreInduttivoPin, INPUT);
   pinMode(LedMetallicoPin, OUTPUT);
   pinMode(LedNonMetallicoPin, OUTPUT);
 }
